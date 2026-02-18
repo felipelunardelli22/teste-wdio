@@ -33,7 +33,7 @@ describe('Tela de formulario ', () => {
     const centro_2 = await $('~drag-c2');
     const centro_destino_2 = await $('~drop-c2'); 
     const centro_3 = await $('~drag-c3');
-    const centro_destino_3 = await $('~drop-c3'); 
+    const centro_destino_3 = await $('~drop-c3');   
 
     // direita
     const direta_1 = await $('~drag-r1');
